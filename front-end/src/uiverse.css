@@ -1,0 +1,133 @@
+/* Uiverse.io Inspired Components - Strict Dark Forest / White Logic */
+
+/* Glassmorphism Card (Global) */
+.uiverse-card {
+    background: #41A632;
+    /* Green bg for Light Mode (User Request) */
+    /* backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px); */
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+        0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 10px 15px -3px rgba(5, 38, 10, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #ffffff;
+    /* Light Mode Text: White */
+}
+
+.dark .uiverse-card {
+    background: #05260A;
+    /* Dark Mode Bg: Dark Forest */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+    color: #DFF2DC;
+    /* Dark Mode Text: Mint */
+}
+
+.uiverse-card:hover {
+    transform: translateY(-4px) scale(1.005);
+    box-shadow:
+        0 20px 25px -5px rgba(5, 38, 10, 0.1),
+        0 8px 10px -6px rgba(5, 38, 10, 0.1);
+}
+
+/* Gradient Button: #41A632 */
+.uiverse-button {
+    background: #41A632;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(65, 166, 50, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.uiverse-button:hover {
+    background: #368a29;
+    transform: scale(1.02);
+    box-shadow: 0 6px 16px rgba(65, 166, 50, 0.35);
+}
+
+.uiverse-button:active {
+    transform: scale(0.98);
+}
+
+/* Input Field */
+.uiverse-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.dark .uiverse-input {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.uiverse-input:focus {
+    border-color: #41A632;
+    box-shadow: 0 4px 12px rgba(65, 166, 50, 0.1);
+}
+
+/* Toggle Switch */
+.uiverse-toggle {
+    position: relative;
+    display: inline-block;
+    width: 52px;
+    height: 28px;
+}
+
+.uiverse-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.uiverse-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #e2e8f0;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.uiverse-slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+input:checked+.uiverse-slider {
+    background-color: #41A632;
+}
+
+input:focus+.uiverse-slider {
+    box-shadow: 0 0 1px #41A632;
+}
+
+input:checked+.uiverse-slider:before {
+    transform: translateX(24px);
+}
